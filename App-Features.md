@@ -1,4 +1,4 @@
-App Features:
+
 
 1. como usuario tengo una función que me permite seleccionar una película de mi disco rígido
 1. como usuario puedo visualizar esa secuencia de video (play)
